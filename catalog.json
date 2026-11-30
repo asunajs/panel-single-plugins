@@ -19,10 +19,10 @@
       ],
       "type": "release",
       "repo": "asunajs/mcloud-plugin",
-      "asset": "mcloud-plugin-0.7.10-panel08.zip",
+      "asset": "mcloud-plugin-0.8.0-panel08.zip",
       "min_panel": "0.8.3",
-      "sha256": "3787c0606d138afdde6910765d3ef570f11922bd9f449d28faae688c5dbd017b",
-      "version": "0.7.10"
+      "sha256": "6e0ffcea26397f115a5ff8029a0977267796053030a1bf995ee8eea2c0660531",
+      "version": "0.8.0"
     },
     {
       "id": "mgmusic",
