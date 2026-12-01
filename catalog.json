@@ -78,9 +78,9 @@
       "type": "url",
       "repo": "asunajs/panel-single-plugins",
       "min_panel": "0.8.3",
-      "sha256": "2d972a166d7fc2aa350b1cbb98f1c5ffbc529e2196ab75d248ce1bf049230ec8",
-      "version": "0.5.2",
-      "url": "https://github.com/asunajs/panel-single-plugins/releases/download/yangshipin-0.5.2/yangshipin-0.5.2-panel08.zip"
+      "sha256": "953285764b23ef7d0711f633847a4d3ca229465846b307766bd18e7c31e3a380",
+      "version": "0.5.3",
+      "url": "https://github.com/asunajs/panel-single-plugins/releases/download/yangshipin-0.5.3/yangshipin-0.5.3-panel08.zip"
     },
     {
       "id": "shop",
