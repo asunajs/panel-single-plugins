@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T00:20:16Z",
+  "updated_at": "2026-12-02T00:36:41Z",
   "plugins": [
     {
       "id": "mcloud",
@@ -114,10 +114,11 @@
       ],
       "type": "url",
       "repo": "asunajs/panel-single-plugins",
-      "min_panel": "0.8.0",
-      "sha256": "80de7d156abae4d89fb970d2060e6a7ac3619a9eedcdf73c30f938db2af99ba9",
-      "version": "0.2.0",
-      "url": "https://github.com/asunajs/panel-single-plugins/releases/download/cmcc-0.2.0/cmcc-0.2.0-panel0800.zip"
+      "min_panel": "0.9.11",
+      "sha256": "67b2b1a07cf67f457a64ac1657a32228563fe01b6a66a8f27f394f00c6b6b894",
+      "encrypted": true,
+      "version": "0.2.1",
+      "url": "https://github.com/asunajs/panel-single-plugins/releases/download/cmcc-0.2.1/cmcc-0.2.1-panel0800.zip"
     }
   ]
 }
