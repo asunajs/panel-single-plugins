@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T02:13:33Z",
+  "updated_at": "2026-12-02T02:27:20Z",
   "plugins": [
     {
       "id": "mcloud",
@@ -95,10 +95,10 @@
       ],
       "type": "url",
       "repo": "asunajs/panel-single-plugins",
-      "url": "https://github.com/asunajs/panel-single-plugins/releases/download/shop-0.4.1/shop-0.4.1-panel08.zip",
+      "url": "https://github.com/asunajs/panel-single-plugins/releases/download/shop-0.4.2/shop-0.4.2-panel08.zip",
       "min_panel": "0.8.3",
-      "sha256": "ecefea97e73738d79bdf2792546fb3f5bf24cc33b3318bb220a4996a2f7ee8f9",
-      "version": "0.4.1"
+      "sha256": "712d26897e4b5e7a55c89f10c3e012dbdfc74d8be1f7ba45b3f1bfc2615f2972",
+      "version": "0.4.2"
     },
     {
       "id": "cmcc",
