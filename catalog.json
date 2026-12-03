@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02T02:27:20Z",
+  "updated_at": "2026-12-03T14:15:00Z",
   "plugins": [
     {
       "id": "mcloud",
@@ -99,26 +99,6 @@
       "min_panel": "0.8.3",
       "sha256": "712d26897e4b5e7a55c89f10c3e012dbdfc74d8be1f7ba45b3f1bfc2615f2972",
       "version": "0.4.2"
-    },
-    {
-      "id": "cmcc",
-      "name": "中国移动",
-      "summary": "中国移动：短信验证码登录（含自动续期）、签到与领奖、AI豆任务/苗/兑换、七日打卡、网龄成长、评价有礼、追剧领福利",
-      "tags": [
-        "中国移动",
-        "签到",
-        "AI豆"
-      ],
-      "provides": [
-        "cmcc"
-      ],
-      "type": "url",
-      "repo": "asunajs/panel-single-plugins",
-      "min_panel": "0.9.12",
-      "sha256": "d2d72c389930395d29396e3fcfb86d5e2f28e3affa76b87a1894728fdcefea30",
-      "encrypted": true,
-      "version": "0.2.2",
-      "url": "https://github.com/asunajs/panel-single-plugins/releases/download/cmcc-0.2.2/cmcc-0.2.2-panel0912.zip"
     }
   ]
 }
