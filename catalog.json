@@ -114,11 +114,11 @@
       ],
       "type": "url",
       "repo": "asunajs/panel-single-plugins",
-      "min_panel": "0.9.11",
-      "sha256": "67b2b1a07cf67f457a64ac1657a32228563fe01b6a66a8f27f394f00c6b6b894",
+      "min_panel": "0.9.12",
+      "sha256": "d2d72c389930395d29396e3fcfb86d5e2f28e3affa76b87a1894728fdcefea30",
       "encrypted": true,
-      "version": "0.2.1",
-      "url": "https://github.com/asunajs/panel-single-plugins/releases/download/cmcc-0.2.1/cmcc-0.2.1-panel0800.zip"
+      "version": "0.2.2",
+      "url": "https://github.com/asunajs/panel-single-plugins/releases/download/cmcc-0.2.2/cmcc-0.2.2-panel0912.zip"
     }
   ]
 }
