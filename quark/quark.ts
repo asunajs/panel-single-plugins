@@ -13,7 +13,7 @@
  * 老版用的是老面板（QuickJS）的 `host-api`，在 0.4 里加载期就会报
  * `Error resolving module 'host-api'`。逐条对应关系：
  *
- *   · `import {...} from 'host-api'`      → `from 'panel:host'`
+ *   · `import {...} from 'host-api'`      → `from './panel-host.mjs'`
  *   · `config()`                          → `self_config()`（异步，读本插件自己的配置）
  *   · `http_fetch(url, opts)`             → 同名，但**失败是抛错**（0.3 才是回 `{error}`）
  *   · `log('info', msg)`                  → `info(msg)`
@@ -30,9 +30,9 @@ import {
   register_cron,
   register_handler,
   self_config,
-} from 'panel:host';
+} from './panel-host.mjs';
 
-const VERSION = '0.2.0';
+const VERSION = '0.3.0';
 
 type Auth = { kps: string; sign: string; vcode: string };
 type HttpResult = {
