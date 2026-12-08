@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_at": "2026-12-08T07:55:00Z",
+ "updated_at": "2026-12-08T08:00:00Z",
  "plugins": [
   {
    "id": "mcloud",
@@ -19,10 +19,10 @@
    ],
    "type": "release",
    "repo": "asunajs/mcloud-plugin",
-   "asset": "mcloud-plugin-3.9.1-panel10.zip",
+   "asset": "mcloud-plugin-3.9.2-panel10.zip",
    "min_panel": "0.10.0",
-   "sha256": "d0d017f5fafe6fe6b6ada6da4716bda350121c259921c072c525f9b10bb31b72",
-   "version": "3.9.1"
+   "sha256": "b6fea82cf1ef22980336e0717031900442a006cc049c74d2fbc2c13778b73e0b",
+   "version": "3.9.2"
   },
   {
    "id": "mgmusic",
