@@ -1,104 +1,104 @@
 {
- "schema": 1,
- "updated_at": "2026-12-08T08:00:00Z",
- "plugins": [
-  {
-   "id": "mcloud",
-   "name": "移动云盘",
-   "summary": "移动云盘签到 / 抽奖 / 兑换 / 直播任务（四个插件一个包）",
-   "tags": [
-    "网盘",
-    "签到",
-    "移动"
-   ],
-   "provides": [
-    "mcloud",
-    "mcloud-daily",
-    "mcloud-exchange",
-    "mcloud-live"
-   ],
-   "type": "release",
-   "repo": "asunajs/mcloud-plugin",
-   "asset": "mcloud-plugin-3.9.2-panel10.zip",
-   "min_panel": "0.10.0",
-   "sha256": "b6fea82cf1ef22980336e0717031900442a006cc049c74d2fbc2c13778b73e0b",
-   "version": "3.9.2"
-  },
-  {
-   "id": "mgmusic",
-   "name": "咪咕音乐",
-   "summary": "咪咕音乐金币中心：签到、评论、听歌补报、领奖",
-   "tags": [
-    "音乐",
-    "签到",
-    "咪咕"
-   ],
-   "provides": [
-    "mgmusic"
-   ],
-   "type": "release",
-   "repo": "asunajs/mgmusic-plugin",
-   "asset": "mgmusic-plugin-0.9.0-panel10.zip",
-   "min_panel": "0.10.0",
-   "sha256": "e202934cd6600c57a568a1141d94a441607191900217586e2731f2f844a33c3f",
-   "version": "0.9.0"
-  },
-  {
-   "id": "quark",
-   "name": "夸克网盘",
-   "summary": "夸克网盘每日签到（单账号）",
-   "tags": [
-    "夸克",
-    "签到",
-    "网盘"
-   ],
-   "provides": [
-    "quark"
-   ],
-   "type": "file",
-   "repo": "asunajs/panel-single-plugins",
-   "path": "quark/quark.ts",
-   "ref": "main",
-   "sha256": "b239c89f0470cb11ec57135b5cbee8cfe1de85f4fc5607483f04224821c39c78",
-   "min_panel": "0.10.0",
-   "version": "0.3.0"
-  },
-  {
-   "id": "yangshipin",
-   "name": "央视频",
-   "summary": "央视频：短信验证码登录（含自动续期）、每日任务结算、积分领取、兑吧签到",
-   "tags": [
-    "央视频",
-    "签到",
-    "积分"
-   ],
-   "provides": [
-    "yangshipin"
-   ],
-   "type": "url",
-   "repo": "asunajs/panel-single-plugins",
-   "min_panel": "0.10.0",
-   "sha256": "6a5fd89a7b1794df525574be52552558c6011348ef846c18a87579a5e2d2ef16",
-   "version": "0.6.0",
-   "url": "https://github.com/asunajs/panel-single-plugins/releases/download/yangshipin-0.6.0/yangshipin-0.6.0-panel10.zip"
-  },
-  {
-   "id": "shop",
-   "name": "插件商店",
-   "summary": "按一份目录清单装插件；商店自己也在清单里，可以自我更新",
-   "tags": [
-    "商店",
-    "工具"
-   ],
-   "provides": [
-    "shop"
-   ],
-   "type": "url",
-   "repo": "asunajs/panel-single-plugins",
-   "url": "https://github.com/asunajs/panel-single-plugins/releases/download/shop-0.4.3/shop-0.4.3-panel10.zip",
-   "min_panel": "0.10.0",
-   "sha256": "ce897c85c1508e4cf7ecf5b58194f6a6d2c51ce54a0f0204e045b6cc1fe38d3d",
-   "version": "0.4.3"
-  }
- ]
+  "schema": 1,
+  "updated_at": "2026-12-09T14:11:51Z",
+  "plugins": [
+    {
+      "id": "mcloud",
+      "name": "移动云盘",
+      "summary": "移动云盘签到 / 抽奖 / 兑换 / 直播任务（四个插件一个包）",
+      "tags": [
+        "网盘",
+        "签到",
+        "移动"
+      ],
+      "provides": [
+        "mcloud",
+        "mcloud-daily",
+        "mcloud-exchange",
+        "mcloud-live"
+      ],
+      "type": "release",
+      "repo": "asunajs/mcloud-plugin",
+      "asset": "mcloud-plugin-3.9.2-panel10.zip",
+      "min_panel": "0.10.0",
+      "sha256": "b6fea82cf1ef22980336e0717031900442a006cc049c74d2fbc2c13778b73e0b",
+      "version": "3.9.2"
+    },
+    {
+      "id": "mgmusic",
+      "name": "咪咕音乐",
+      "summary": "咪咕音乐金币中心：签到、评论、听歌补报、领奖",
+      "tags": [
+        "音乐",
+        "签到",
+        "咪咕"
+      ],
+      "provides": [
+        "mgmusic"
+      ],
+      "type": "release",
+      "repo": "asunajs/mgmusic-plugin",
+      "asset": "mgmusic-plugin-0.9.0-panel10.zip",
+      "min_panel": "0.10.0",
+      "sha256": "e202934cd6600c57a568a1141d94a441607191900217586e2731f2f844a33c3f",
+      "version": "0.9.0"
+    },
+    {
+      "id": "quark",
+      "name": "夸克网盘",
+      "summary": "夸克网盘每日签到（单账号）",
+      "tags": [
+        "夸克",
+        "签到",
+        "网盘"
+      ],
+      "provides": [
+        "quark"
+      ],
+      "type": "file",
+      "repo": "asunajs/panel-single-plugins",
+      "path": "quark/quark.ts",
+      "ref": "main",
+      "sha256": "cfaccd2a85982b2527ee3a5e78f3bcad167681b075ea8cdae9ae0d8302bca31f",
+      "min_panel": "0.10.0",
+      "version": "0.3.1"
+    },
+    {
+      "id": "yangshipin",
+      "name": "央视频",
+      "summary": "央视频：短信验证码登录（含自动续期）、每日任务结算、积分领取、兑吧签到",
+      "tags": [
+        "央视频",
+        "签到",
+        "积分"
+      ],
+      "provides": [
+        "yangshipin"
+      ],
+      "type": "url",
+      "repo": "asunajs/panel-single-plugins",
+      "min_panel": "0.10.0",
+      "sha256": "6a5fd89a7b1794df525574be52552558c6011348ef846c18a87579a5e2d2ef16",
+      "version": "0.6.0",
+      "url": "https://github.com/asunajs/panel-single-plugins/releases/download/yangshipin-0.6.0/yangshipin-0.6.0-panel10.zip"
+    },
+    {
+      "id": "shop",
+      "name": "插件商店",
+      "summary": "按一份目录清单装插件；商店自己也在清单里，可以自我更新",
+      "tags": [
+        "商店",
+        "工具"
+      ],
+      "provides": [
+        "shop"
+      ],
+      "type": "url",
+      "repo": "asunajs/panel-single-plugins",
+      "url": "https://github.com/asunajs/panel-single-plugins/releases/download/shop-0.4.3/shop-0.4.3-panel10.zip",
+      "min_panel": "0.10.0",
+      "sha256": "ce897c85c1508e4cf7ecf5b58194f6a6d2c51ce54a0f0204e045b6cc1fe38d3d",
+      "version": "0.4.3"
+    }
+  ]
 }

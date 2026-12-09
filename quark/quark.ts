@@ -15,7 +15,7 @@
  *
  *   · `import {...} from 'host-api'`      → `from './panel-host.mjs'`
  *   · `config()`                          → `self_config()`（异步，读本插件自己的配置）
- *   · `http_fetch(url, opts)`             → 同名，但**失败是抛错**（0.3 才是回 `{error}`）
+ *   · `http_fetch(url, opts)`             → `await fetch(url, opts)`（同步桥已删，失败是抛错）
  *   · `log('info', msg)`                  → `info(msg)`
  *   · `start(msg)`                        → `info(msg)`
  *   · `success(msg)`                      → `info(msg)` + `notify(标题, msg)`
@@ -24,7 +24,7 @@
  */
 
 import {
-  http_fetch,
+  fetch,
   info,
   notify,
   register_cron,
@@ -32,7 +32,7 @@ import {
   self_config,
 } from './panel-host.mjs';
 
-const VERSION = '0.3.0';
+const VERSION = '0.3.1';
 
 type Auth = { kps: string; sign: string; vcode: string };
 type HttpResult = {
@@ -120,7 +120,7 @@ function queryString(auth: Auth): string {
   );
 }
 
-function request(auth: Auth, action: 'info' | 'sign'): any {
+async function request(auth: Auth, action: 'info' | 'sign'): Promise<any> {
   const endpoint = `${API_BASE}/${action}?${queryString(auth)}`;
   const options: any = {
     method: action === 'sign' ? 'POST' : 'GET',
@@ -134,9 +134,9 @@ function request(auth: Auth, action: 'info' | 'sign'): any {
 
   let res: HttpResult;
   try {
-    res = http_fetch(endpoint, options);
+    res = await fetch(endpoint, options);
   } catch (e: any) {
-    // 0.4 的 http_fetch 失败是**抛错**（0.3 才回 `{error}`）。
+    // fetch 失败是**抛错**（0.3 的 http_fetch 才是回 `{error}`）。
     // 不要把 endpoint 拼进错误里：query 里有 sign / vcode。
     const msg = text(e && e.message ? e.message : e);
     const statusInError = msg.match(/http status:\s*(\d+)/i);
@@ -192,7 +192,7 @@ async function run(): Promise<void> {
   info(`夸克签到开始（v${VERSION}）`);
   const auth = await readAuth();
 
-  const data = request(auth, 'info');
+  const data = await request(auth, 'info');
   if (Number(data.code) !== 0) {
     throw new Error(`获取签到信息失败：${text(data.message) || data.code}`);
   }
@@ -211,7 +211,7 @@ async function run(): Promise<void> {
     return;
   }
 
-  const signed = request(auth, 'sign');
+  const signed = await request(auth, 'sign');
   const code = Number(signed.code);
   if (code === 44210) {
     info('今日已签到（夸克返回 44210）');

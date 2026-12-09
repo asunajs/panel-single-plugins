@@ -1,10 +1,13 @@
 {
   "title": "夸克网盘",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "order": 30,
   "description": "夸克网盘每日签到；每天 8 点自动跑，也可在任务列表手动运行",
   "min_panel": "0.10.0",
-  "capabilities": ["http", "notify"],
+  "capabilities": [
+    "http",
+    "notify"
+  ],
   "config": {
     "fields": [
       {
@@ -21,8 +24,16 @@
         "type": "text",
         "help": "不想贴整条链接时，也可以分开填这三个值"
       },
-      { "name": "sign", "label": "sign（可选）", "type": "password" },
-      { "name": "vcode", "label": "vcode（可选）", "type": "password" }
+      {
+        "name": "sign",
+        "label": "sign（可选）",
+        "type": "password"
+      },
+      {
+        "name": "vcode",
+        "label": "vcode（可选）",
+        "type": "password"
+      }
     ]
   }
 }
