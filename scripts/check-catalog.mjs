@@ -92,9 +92,31 @@ for (const e of cat.plugins || []) {
       row.why = `缺文件 ${e.path}`;
     } else {
       const got = sha256(readFileSync(p));
-      row.actual = e.version || '(无版本字段)';
-      row.ok = got === e.sha256;
-      row.why = row.ok ? '' : `sha256 不符：目录写 ${String(e.sha256).slice(0, 12)}…，实际 ${got.slice(0, 12)}…`;
+      // 版本以**同目录的清单**为准（单文件插件改版本要同时改源码与 .panel.json）；
+      // 读不到清单就沿用目录里的版本，不猜 —— 猜错了商店会显示一个不存在的版本。
+      const manifest = path.join(path.dirname(p), path.basename(p).replace(/\.(ts|js)$/, '') + '.panel.json');
+      let wantVer = e.version || '(无版本字段)';
+      if (existsSync(manifest)) {
+        try {
+          const mv = JSON.parse(readFileSync(manifest, 'utf8')).version;
+          if (mv) wantVer = String(mv);
+        } catch {
+          // 清单不是合法 JSON：照旧用目录里的版本，下面的 sha 判定仍会兜住
+        }
+      }
+      row.actual = wantVer;
+      row.newSha = got;
+      const verOk = String(e.version || '') === wantVer;
+      const shaOk = got === e.sha256;
+      row.ok = verOk && shaOk;
+      row.why = row.ok
+        ? ''
+        : [
+            shaOk ? '' : `sha256 不符：目录写 ${String(e.sha256).slice(0, 12)}…，实际 ${got.slice(0, 12)}…`,
+            verOk ? '' : `版本不符：目录写 ${e.version || '(空)'}，清单写 ${wantVer}`,
+          ]
+            .filter(Boolean)
+            .join('；');
     }
     rows.push(row);
     continue;

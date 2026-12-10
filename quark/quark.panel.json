@@ -1,9 +1,9 @@
 {
   "title": "夸克网盘",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "order": 30,
   "description": "夸克网盘每日签到；每天 8 点自动跑，也可在任务列表手动运行",
-  "min_panel": "0.10.0",
+  "min_panel": "0.10.10",
   "capabilities": [
     "http",
     "notify"

@@ -15,7 +15,7 @@
  *
  *   · `import {...} from 'host-api'`      → `from './panel-host.mjs'`
  *   · `config()`                          → `self_config()`（异步，读本插件自己的配置）
- *   · `http_fetch(url, opts)`             → `await fetch(url, opts)`（同步桥已删，失败是抛错）
+ *   · `http_fetch(url, opts)`             → `await fetch(url, opts)`（全局 fetch，node 18+；同步桥与面板网络 op 均已删）
  *   · `log('info', msg)`                  → `info(msg)`
  *   · `start(msg)`                        → `info(msg)`
  *   · `success(msg)`                      → `info(msg)` + `notify(标题, msg)`
@@ -24,7 +24,6 @@
  */
 
 import {
-  fetch,
   info,
   notify,
   register_cron,
@@ -32,7 +31,7 @@ import {
   self_config,
 } from './panel-host.mjs';
 
-const VERSION = '0.3.1';
+const VERSION = '0.3.2';
 
 type Auth = { kps: string; sign: string; vcode: string };
 type HttpResult = {
@@ -134,7 +133,13 @@ async function request(auth: Auth, action: 'info' | 'sign'): Promise<any> {
 
   let res: HttpResult;
   try {
-    res = await fetch(endpoint, options);
+    // 原生 fetch 返回 Response（.body 是流不是文本）—— 解包成插件各处用的形状。
+    const raw = await fetch(endpoint, options);
+    const headers: Record<string, string> = {};
+    (raw.headers as unknown as { forEach: (fn: (v: string, k: string) => void) => void }).forEach(
+      (v: string, k: string) => { headers[k] = v; },
+    );
+    res = { status: raw.status, headers, body: await raw.text() };
   } catch (e: any) {
     // fetch 失败是**抛错**（0.3 的 http_fetch 才是回 `{error}`）。
     // 不要把 endpoint 拼进错误里：query 里有 sign / vcode。
