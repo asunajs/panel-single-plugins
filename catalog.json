@@ -20,7 +20,7 @@
       "type": "release",
       "repo": "asunajs/mcloud-plugin",
       "asset": "mcloud-plugin-3.9.2-panel10.zip",
-      "min_panel": "0.10.10",
+      "min_panel": "0.10.0",
       "sha256": "b6fea82cf1ef22980336e0717031900442a006cc049c74d2fbc2c13778b73e0b",
       "version": "3.9.5"
     },
@@ -39,7 +39,7 @@
       "type": "release",
       "repo": "asunajs/mgmusic-plugin",
       "asset": "mgmusic-plugin-0.9.0-panel10.zip",
-      "min_panel": "0.10.10",
+      "min_panel": "0.10.0",
       "sha256": "e202934cd6600c57a568a1141d94a441607191900217586e2731f2f844a33c3f",
       "version": "0.9.1"
     },
@@ -60,7 +60,7 @@
       "path": "quark/quark.ts",
       "ref": "main",
       "sha256": "b96c88c9a3cbee36086f59c3c32c929e5cdeb2511d528e098bf02b514161c47a",
-      "min_panel": "0.10.10",
+      "min_panel": "0.10.0",
       "version": "0.3.2"
     },
     {
@@ -77,7 +77,7 @@
       ],
       "type": "url",
       "repo": "asunajs/panel-single-plugins",
-      "min_panel": "0.10.10",
+      "min_panel": "0.10.0",
       "sha256": "6a5fd89a7b1794df525574be52552558c6011348ef846c18a87579a5e2d2ef16",
       "version": "0.6.0",
       "url": "https://github.com/asunajs/panel-single-plugins/releases/download/yangshipin-0.6.0/yangshipin-0.6.0-panel10.zip"
@@ -96,7 +96,7 @@
       "type": "url",
       "repo": "asunajs/panel-single-plugins",
       "url": "https://github.com/asunajs/panel-single-plugins/releases/download/shop-0.4.3/shop-0.4.3-panel10.zip",
-      "min_panel": "0.10.10",
+      "min_panel": "0.10.0",
       "sha256": "ce897c85c1508e4cf7ecf5b58194f6a6d2c51ce54a0f0204e045b6cc1fe38d3d",
       "version": "0.4.4"
     }
