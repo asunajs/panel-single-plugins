@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T12:10:35Z",
+  "updated_at": "2026-12-11T12:14:14Z",
   "plugins": [
     {
       "id": "cmcc",
@@ -19,7 +19,7 @@
       "type": "url",
       "repo": "asunajs/panel-single-plugins",
       "min_panel": "0.9.12",
-      "sha256": "17a31f6334430926a4af909f9e12c3a6823d0ce922af16fb719d4d74f2010892",
+      "sha256": "f38744ba9e7759035e3c47fe74af7f45bf4b60e873e22d0418c410bbf82745eb",
       "encrypted": true,
       "version": "0.4.0",
       "url": "https://github.com/asunajs/panel-single-plugins/releases/download/cmcc-0.4.0/cmcc-0.4.0-panel0912.zip"
